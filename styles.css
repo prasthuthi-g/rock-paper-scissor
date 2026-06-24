@@ -6,8 +6,8 @@
 }
 
 h1{
-    background-color: rgb(196, 249, 121);
-    color: rgb(90, 0, 0);
+    background-color:rgb(220, 17, 17);
+    color:black;
     line-height: 50px;
 }
 
@@ -33,7 +33,7 @@ h1{
     width: 160px;
     object-fit: cover;
     border-radius: 50%;
-    border: 1px solid rgb(90, 0, 0);
+    border: 1px solid rgb(220, 17, 17);
 }
 
 .score-board{
@@ -54,8 +54,8 @@ h1{
 }
 
 #msg{
-    background-color: rgb(196, 249, 121);
-    color:rgb(90, 0, 0);
+    background-color: rgb(220,17,17);
+    color:black
     font-size: 25px;
     display: inline;
     padding: 15px;
